@@ -1,0 +1,6 @@
+{
+  "page": "create index invoices_customer_idx on invoices (customer_id)",
+  "line": "invoices_customer_idx",
+  "anchor": "invoices",
+  "draft": "Apply invoices_customer_idx from the migration."
+}
